@@ -1,0 +1,24 @@
+Todays learning:
+
+* Learned about the DevOps roadmap and its key stages.
+
+* Understood the importance of Linux in DevOps.
+
+* Learned the basics of Git and GitHub.
+
+* Understood CI/CD pipeline concepts.
+
+* Explored Docker, Kubernetes, cloud, and infrastructure automation.
+
+
+Tomorrows learning:
+
+* Learn Linux commands and file permissions.
+
+* Understand Git and GitHub basics.
+
+* Learn Git branching and merging.
+
+* Understand CI/CD pipeline fundamentals.
+
+* Explore Docker basics and containerization.
