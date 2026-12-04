@@ -1,0 +1,17 @@
+Todays learning:
+
+1. Linux Commands: Learn basic Linux commands for file and directory management.
+2. Git and GitHub: Understand version control, repositories, branches, commits, push and pull operations.
+3. Linux File Permissions: Learn Read (4), Write (2), Execute (1), and commands like chmod and chown.
+4. Hard Link and Soft Link: Understand their concepts, differences, and practical usage.
+5. Inode: Learn what an inode is, its purpose, and how Linux manages files using inode numbers.
+5. File and directory management commands.
+
+
+Tomorrows learning:
+
+1. will learn about Linux Process Management Commands.
+2. System Information Commands: Learn commands to check CPU, memory, disk space, hostname, and running processes.
+3. Networking Commands: Learn basic Linux networking commands to check connectivity, IP addresses, DNS, network ports, 
+   and remote server connections.
+
