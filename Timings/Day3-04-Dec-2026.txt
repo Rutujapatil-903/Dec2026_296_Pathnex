@@ -1,0 +1,17 @@
+Today's learning:
+
+
+1. will learn about Linux Process Management Commands.
+2. System Information Commands: Learn commands to check CPU, memory, disk space, hostname, and running processes.
+3. Networking Commands: Learn basic Linux networking commands to check connectivity, IP addresses, DNS, network ports, 
+   and remote server connections.
+4. Practised Linux networking commands.
+5. Learned how to check IP addresses in Linux and Windows.
+6. Understood IPv4 vs IPv6.
+7. Learned the difference between public and private IP addresses.
+
+
+Tomorrows learning:
+
+1, Linux User Management Commands.
+2. Linux Group Management Commands
