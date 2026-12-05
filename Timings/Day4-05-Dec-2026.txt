@@ -1,0 +1,14 @@
+Today's Learning:
+1. Linux User Management Commands.
+2. Linux Group Management Commands.
+3. Environment Variable Commands.
+4. User and Group Information (UID/GID).
+5. Linux Terminal Shortcut Commands.
+6. Run level
+
+Tomorrows learning:
+
+1. About Git.
+2. Key Concepts in Git.
+3. Basic Git Commands.
+4. Working with Branches
