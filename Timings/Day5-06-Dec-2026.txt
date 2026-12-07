@@ -1,0 +1,17 @@
+Today's Learning – Git Commands and Operations
+
+1. Git Clone: Learned how to clone an existing remote repository from GitHub to a local system.
+2. Git Branch: Learned how to create, list, and manage different branches.
+3. Git Checkout: Learned how to switch between different branches.
+4. Git Add: Learned how to stage new or modified files before committing.
+5. Git Commit: Learned how to save staged changes in the local repository with a commit message.
+6. Git Push: Learned how to upload local committed changes to the remote GitHub repository.
+7. Git Stash: Learned how to temporarily save uncommitted changes.
+8. Git Stash Pop: Learned how to restore previously stashed changes.
+9. Git Reset: Learned how to undo commits or remove changes from the staging area.
+10. Git Restore: Learned how to discard working directory changes or restore files.
+11. Git Status: Learned how to check the current repository status, including modified, staged, and untracked files.
+
+Tomorrows Learning:
+
+1. AWS class
