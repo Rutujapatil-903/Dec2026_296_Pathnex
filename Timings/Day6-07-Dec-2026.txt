@@ -1,0 +1,13 @@
+Today's Learning – AWS
+1. AWS Basics: Introduction to cloud computing, AWS services, scalability, and the Pay-as-you-go model.
+2. AWS Landing Zone: Understanding multi-account structure, environment organization, security, and governance.
+3. AWS Control Tower: Centralized AWS account management, governance, and preventive/detective guardrails.
+4. Amazon EC2: Introduction to virtual servers and launching and managing EC2 instances.
+5. EC2 Components: Understanding AMI, Instance Types, Key Pairs, Security Groups, and EBS storage.
+6. EC2 Operations: Learning Start, Stop, Reboot, and Terminate operations.
+7. Overall Understanding: How AWS environments are organized, secured, and managed.
+
+Tomorrow's Learning – AWS IAM, VPC & AMI
+1. IAM: Users, Groups, Roles, Policies, authentication, and access management.
+2. VPC: Virtual Private Cloud, Public/Private Subnets, Internet Gateway, NAT Gateway, and Route Tables.
+3. AMI: Amazon Machine Image, its components, and launching EC2 instances using AMIs.
