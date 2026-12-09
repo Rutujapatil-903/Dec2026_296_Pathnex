@@ -1,0 +1,16 @@
+Today's Learning – AWS Services and Networking
+1. IAM Roles & Policies: Managing AWS access, permissions, and user authorization.
+2. VPC: Creating isolated virtual networks with Public and Private Subnets.
+3. Amazon S3: Storing and managing files, documents, backups, and application data using Buckets.
+4. Route 53: DNS management and routing domain names to resources.
+5. Security Groups: Controlling inbound and outbound traffic at the EC2 instance level.
+6. NACL: Controlling network traffic at the subnet level using Allow and Deny rules.
+7. Session Manager: Securely accessing EC2 instances without direct SSH connections.
+8. NAT Gateway: Providing internet access to resources in Private Subnets.
+9. Internet Gateway: Connecting a VPC to the internet.
+10. CloudTrail: Recording and monitoring AWS account activities and API calls.
+
+Tomorrow's Learning – AWS Services
+1. EKS (Elastic Kubernetes Service): Understanding managed Kubernetes and containerized application deployment.
+2. Auto Scaling: Learning automatic scaling of EC2 instances based on resource demand.
+3. CloudWatch: Understanding AWS monitoring, metrics, logs, and alarms.
