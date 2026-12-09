@@ -1,0 +1,14 @@
+**Today's Learning – AWS Services**
+
+1. Amazon EKS – Container orchestration and Kubernetes management.
+2. AWS Lambda – Serverless computing and event-driven execution.
+3. AWS Auto Scaling – Automatically scaling EC2 instances based on demand.
+4. AWS Security Services – IAM, WAF, Shield, GuardDuty, and KMS.
+5. AWS Database Services – RDS, DynamoDB, Aurora, Redshift, and ElastiCache.
+6. Understanding the use cases and practical applications of these AWS services.
+
+Tomorrow's Learning – AWS Services
+1. AWS Key Management Service (KMS) – Managing encryption keys to secure data.
+2. AWS Systems Manager (SSM) – Managing and monitoring AWS resources and EC2 instances.
+3. Amazon RDS – Managing relational databases such as MySQL, PostgreSQL, and SQL Server.
+4. Amazon Aurora – Understanding a high-performance relational database compatible with MySQL and PostgreSQL.
