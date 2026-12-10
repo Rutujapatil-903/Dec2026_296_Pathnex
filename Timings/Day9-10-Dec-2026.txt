@@ -1,0 +1,13 @@
+Today's Learning – AWS Services
+1. AWS CloudFront – Content Delivery Network (CDN) for faster content delivery.
+2. AWS CodePipeline – Automates CI/CD workflows and application deployment.
+3. AWS CodeBuild – Automates code compilation, building, and testing.
+4. AWS X-Ray – Application monitoring, debugging, and performance tracking.
+5. AWS Batch – Executes large-scale batch processing and computing jobs.
+6. AWS EFS – Provides scalable shared file storage for multiple EC2 instances.
+7. AWS Snowball – Transfers large amounts of data between local data centers and AWS.
+
+Tomorrow's Learning – Kubernetes
+Topics to learn:
+1. Introduction to Kubernetes and its architecture.
+2. Kubernetes components – Master Node and Worker Node.
