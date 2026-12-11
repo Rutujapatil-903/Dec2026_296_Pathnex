@@ -1,0 +1,14 @@
+Today's Learning – Docker
+
+1. Understood Docker architecture and how containers share the host OS kernel.
+2. Learned the difference between Docker containers and virtual machines.
+3. Learned Dockerfile instructions and how to build Docker images.
+4. Understood how to tag and push Docker images to Docker Hub.
+5. Learned Docker networking for communication between containers.
+6. Understood Docker volumes and their importance in persistent data storage.
+7. Learned how Docker makes application deployment lightweight, portable, and efficient.
+
+Tomorrow's Learning – Kubernetes
+1. Introduction to Kubernetes and container orchestration.
+2. Understanding Kubernetes architecture and its components.
+3. Learned about Pods, Nodes, Clusters, and Namespaces.
