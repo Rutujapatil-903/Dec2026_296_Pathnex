@@ -1,0 +1,10 @@
+Today's Learning – Kubernetes
+1. Learned about Kubernetes architecture and its working.
+2. Understood Control Plane and Worker Node components.
+3. Learned about Pods and container management.
+4. Understood Deployments and replica management.
+5. Learned how Services provide network connectivity to Pods.
+6. Understood how Kubernetes manages application deployment, scaling, and availability.
+
+Tomorrow's Learning – Kubernetes
+Remaining concepts of Kubernetes.
