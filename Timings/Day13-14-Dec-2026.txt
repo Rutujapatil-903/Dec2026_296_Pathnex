@@ -1,0 +1,14 @@
+Today's Learning – Kubernetes & Terraform
+
+1. StatefulSet: Manages stateful applications with stable Pod identities and persistent storage.
+2. Affinity: Controls Pod scheduling on preferred nodes.
+3. Anti-Affinity: Distributes Pods across different nodes to improve availability.
+4. Taints and Tolerations: Control which Pods can run on specific Kubernetes nodes.
+5. AWS EKS with Terraform:
+   - Learned how to create an EKS cluster using Terraform.
+   - Configured AWS provider, networking, EKS cluster, and worker nodes.
+   - Understood Infrastructure as Code (IaC).
+6. Terraform Commands:
+   - `terraform init` – Initializes the project.
+   - `terraform plan` – Previews infrastructure changes.
+   - `terraform apply` – Creates the infrastructure.
