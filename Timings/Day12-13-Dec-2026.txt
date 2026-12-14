@@ -1,0 +1,8 @@
+Today's Learning – Kubernetes
+
+1. Kubernetes Cluster Creation: Hands-on experience creating and managing a Kubernetes cluster.
+2. Nodes: Learned about Control Plane and Worker Nodes and their roles in a Kubernetes cluster.
+3. Pods: Understood Pod creation, management, and how containers run inside Pods.
+4. StatefulSets: Learned how StatefulSets manage stateful applications with stable Pod identities and persistent storage.
+5. DaemonSets: Understood how DaemonSets ensure that a specific Pod runs on every selected Worker Node.
+6. Practical Commands: Practiced basic Kubernetes commands to check nodes and Pods, such as kubectl get nodes and kubectl get pods.
