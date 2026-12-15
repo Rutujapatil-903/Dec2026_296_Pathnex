@@ -1,0 +1,9 @@
+Today's Learning – Kubernetes Revision
+- Revised Kubernetes architecture and its major components.
+- Reviewed Control Plane and Worker Node components.
+- Revised Pods, Deployments and Services.
+- Understood StatefulSets and DaemonSets.
+- Revised Cluster Autoscaler and automatic node scaling.
+- Understood the importance of ClusterIP for internal communication between services.
+- Reviewed how Kubernetes manages application deployment
+
