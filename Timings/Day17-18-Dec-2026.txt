@@ -1,0 +1,7 @@
+Today's Learning – Helm + Argo CD Integration
+- Learned how Helm and Argo CD work together in Kubernetes.
+- Understood Helm Charts and their structure.
+- Learned how to connect GitHub with Argo CD.
+- Understood the application deployment workflow.
+- Learned manifest rendering and synchronization.
+- Explored auto-sync, monitoring, and rollback features.
