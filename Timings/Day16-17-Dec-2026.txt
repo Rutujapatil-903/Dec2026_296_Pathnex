@@ -1,0 +1,10 @@
+Today's Learning – Helm in Kubernetes
+1. Learned what Helm is and why it is used in Kubernetes.
+2. Understood the importance and advantages of Helm Charts.
+3. Learned the key components of Helm and their functions.
+4. Understood the Helm workflow, including installing, listing, upgrading, and rolling back releases.
+5. Explored the Helm Chart structure and important files:
+  - Chart.yaml – Chart information and metadata.
+  - values.yaml – Default configuration values.
+  - templates/ – Kubernetes resource templates.
+  - charts/ – Stores chart dependencies.
