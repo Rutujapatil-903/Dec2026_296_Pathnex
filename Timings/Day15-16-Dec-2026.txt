@@ -1,0 +1,6 @@
+Today's Learning – Kubernetes
+1. NodePort: Exposes applications outside the cluster using a worker node's IP and port.
+2. LoadBalancer: Exposes applications externally and distributes incoming traffic across pods.
+3. Liveness Probe: Checks application health and restarts unresponsive containers.
+4. Readiness Probe: Checks whether an application is ready to receive traffic.
+5. Startup Probe: Gives applications sufficient time to initialize before other health checks begin.
