@@ -1,0 +1,9 @@
+Today's Learning – Ansible
+
+1. Today, I learned about Ansible and its important concepts:
+2. Inventory: Maintains the list of servers managed by Ansible.
+3. Playbooks: YAML files used to define automation instructions.
+4. Tasks: Individual steps performed inside a playbook.
+5. Modules: Predefined components used to perform operations like installing packages and managing services.
+6. Roles: Organize automation tasks into reusable structures.
+7. Handlers: Execute specific actions, such as restarting services when notified.
