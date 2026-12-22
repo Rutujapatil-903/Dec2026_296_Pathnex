@@ -1,0 +1,7 @@
+Today's Learning – Terraform Commands
+
+- Learned important Terraform commands such as init, fmt, validate, plan, apply, and destroy.
+- Understood how to check and manage infrastructure using Terraform State commands.
+- Learned workspace commands to manage different environments like Dev, QA, and Production.
+- Explored variable, output, and provider commands.
+- Understood the overall Terraform workflow for creating and managing cloud infrastructure.
