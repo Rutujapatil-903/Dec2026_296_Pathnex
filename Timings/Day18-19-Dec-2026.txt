@@ -1,0 +1,10 @@
+# Today's Learning – Terraform Fundamentals
+
+- Providers: Understood how Terraform connects with cloud platforms like AWS, Azure, and GCP.
+- Resources: Learned how to define and create infrastructure such as EC2 instances, VPCs, and security groups.
+- Modules: Understood how to create reusable Terraform configurations.
+- State Files: Learned how Terraform tracks and maintains information about managed infrastructure.
+- State Locking: Understood how locking prevents multiple users from modifying the state simultaneously.
+- Drift Management: Learned how to identify differences between actual infrastructure and Terraform configuration and how to manage them.
+- Terraform Commands: Revised important commands such as `init`, `fmt`, `validate`, `plan`, `apply`, and `destroy`.
+
