@@ -1,0 +1,8 @@
+Today's Learning – Datadog Monitoring
+1. Introduction to Datadog and its importance in monitoring.
+2. Installed and configured the Datadog Agent.
+3. Integrated Datadog with AWS and EKS.
+4. Monitored EC2 instances, Kubernetes nodes, and pods.
+5. Explored dashboards, metrics, and logs.
+6. Configured monitors and alerts for performance issues.
+7. Troubleshot IAM permissions, Terraform, EKS access, and configuration issues.

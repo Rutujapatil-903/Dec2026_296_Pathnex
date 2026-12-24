@@ -1,0 +1,7 @@
+Today's Learning – CI/CD Pipeline
+Today, I learned about:
+1.  Difference between Continuous Delivery and Continuous Deployment.
+2.  Configuring environment variables and GitHub Secrets in GitHub Actions.
+3.  Writing shell scripts to automate build, testing, and deployment tasks.
+4.  Understanding different CI/CD pipeline stages: Source, Build, Test, Deploy, and Monitor.
+5.  How CI/CD helps automate software delivery and improve deployment efficiency.
