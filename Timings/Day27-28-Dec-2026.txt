@@ -1,0 +1,4 @@
+Today's Learning:
+
+tutorial session on SSL and TLS.
+learned HTTPS, SSL, TLS Cert.
