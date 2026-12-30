@@ -1,0 +1,7 @@
+Today's Learning – DevSecOps
+- DevSecOps: Integrating security into the DevOps lifecycle.
+- SAST: Identifies vulnerabilities by scanning source code.
+- DAST: Tests running applications for security issues.
+- SCA: Checks third-party libraries and dependencies for vulnerabilities.
+- OWASP: Provides guidelines for common web application security risks.
+- CI/CD Security: Integrates automated security checks into the deployment pipeline.
