@@ -1,0 +1,9 @@
+Today's Learning – SRE Concepts
+1. SLA: Agreement with customers.
+2. SLO: Service reliability target.
+3. SLI: Actual performance measurement.
+4. MTTR: Average recovery time.
+5. MTBE: Average time between events.
+6. 5 Whys: Identifying the root cause.
+7. Golden Metrics: Latency, Traffic, Errors, Saturation.
+8. Burn Rate: Speed of error budget consumption.
